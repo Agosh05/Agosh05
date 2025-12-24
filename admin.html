@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Panel | ScholarshipHub</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">ScholarshipHub Admin</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link text-white" href="index.html">Back to site</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container my-5">
+      <h1 class="section-title">Admin dashboard</h1>
+      <div class="row g-4 mb-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Pending applications</h5>
+              <p class="display-6">128</p>
+              <p class="text-muted mb-0">Awaiting document review.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Approved scholarships</h5>
+              <p class="display-6">54</p>
+              <p class="text-muted mb-0">Offers sent this month.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">University partners</h5>
+              <p class="display-6">42</p>
+              <p class="text-muted mb-0">Active and reviewing applications.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card shadow-sm mb-4">
+        <div class="card-body">
+          <h4 class="card-title">Recent applications</h4>
+          <div class="table-responsive">
+            <table class="table align-middle">
+              <thead>
+                <tr>
+                  <th>Applicant</th>
+                  <th>University</th>
+                  <th>Scholarship</th>
+                  <th>Status</th>
+                  <th>Documents</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Rina Ahmed</td>
+                  <td>Tsinghua University</td>
+                  <td>CSC Scholarship</td>
+                  <td><span class="badge bg-warning text-dark">In review</span></td>
+                  <td><a href="#">Download</a></td>
+                </tr>
+                <tr>
+                  <td>Samuel Ortiz</td>
+                  <td>Peking University</td>
+                  <td>PKU President Scholarship</td>
+                  <td><span class="badge bg-success">Approved</span></td>
+                  <td><a href="#">Download</a></td>
+                </tr>
+                <tr>
+                  <td>Amina Diallo</td>
+                  <td>Fudan University</td>
+                  <td>Fudan Scholarship</td>
+                  <td><span class="badge bg-info text-dark">Pending</span></td>
+                  <td><a href="#">Download</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <h4 class="card-title">Update scholarships</h4>
+              <p class="text-muted">Edit scholarship requirements or funding details.</p>
+              <button class="btn btn-outline-primary" type="button">Manage scholarships</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <h4 class="card-title">University management</h4>
+              <p class="text-muted">Add new partner universities or update profiles.</p>
+              <button class="btn btn-outline-primary" type="button">Manage universities</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer py-4 text-center">
+      <div class="container">Admin access is secured with role-based controls.</div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
